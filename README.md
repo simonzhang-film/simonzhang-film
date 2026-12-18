@@ -13,7 +13,7 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>🎞️ <a href="https://github.com/zjc1991218-bot/footage-rescue">Footage Rescue</a></h3>
+      <h3>🎞️ <a href="https://github.com/simonzhang-film/footage-rescue">Footage Rescue</a></h3>
       <p><b>Clean-room lossless recovery for power-loss camera footage</b></p>
       <ul>
         <li>Rescues Sony <code>.RSV</code>, Panasonic <code>.MDT</code>, and truncated <code>.MP4</code> clips without re-encoding</li>
@@ -23,7 +23,7 @@
       <p><code>SwiftUI</code> · <code>Python</code> · <code>ISOBMFF</code> · <code>HEVC 10-bit</code></p>
     </td>
     <td width="50%" valign="top">
-      <h3>✂️ <a href="https://github.com/zjc1991218-bot/CutPilot">CutPilot</a></h3>
+      <h3>✂️ <a href="https://github.com/simonzhang-film/CutPilot">CutPilot</a></h3>
       <p><b>Local AI-powered video editing assistant for macOS</b></p>
       <ul>
         <li>Intelligent local speech transcription & precise subtitle timecode alignment</li>
