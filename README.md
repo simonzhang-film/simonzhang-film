@@ -1,89 +1,122 @@
-<h2 align="center">Hi, I'm Simon Zhang 👋</h2>
+<h1 align="center">Simon Zhang</h1>
 
 <p align="center">
-  <b>Filmmaker & Indie Developer</b> · Local, privacy-first tools for real-world video production & post-production.
+  <b>Filmmaker &amp; Indie Developer</b>
   <br />
-  <sub>影视创作者 & 独立开发者 · 专注本地运行、隐私优先、不碰原素材的实战影视与后期工具</sub>
+  Local, privacy-first macOS tools for video production &amp; post-production.
+  <br />
+  <sub>影像创作者 &amp; 独立开发者 · 专注打造本地运行、隐私优先的 macOS 影视后期效率工具</sub>
 </p>
 
 <p align="center">
-  <a href="https://github.com/simonzhang-film/footage-rescue/releases/tag/v0.4.0"><img src="https://img.shields.io/badge/Download-Footage_Rescue_v0.4.0-0071E3?style=for-the-badge&logo=apple&logoColor=white" alt="Download Footage Rescue v0.4.0" /></a>
-  <a href="https://www.filmgearmedia.com/"><img src="https://img.shields.io/badge/Website-FilmGear_Media-111111?style=for-the-badge&logo=safari&logoColor=white" alt="FilmGear Media" /></a>
-  <a href="https://ifdian.net/a/simonzhangfilm"><img src="https://img.shields.io/badge/Sponsor-%E7%88%B1%E5%8F%91%E7%94%B5-946CE6?style=for-the-badge&logo=githubsponsors&logoColor=white" alt="爱发电 Sponsor" /></a>
-  <a href="https://github.com/simonzhang-film/footage-rescue/issues"><img src="https://img.shields.io/badge/Contact-Issues_%26_Licensing-2DA44E?style=for-the-badge&logo=github&logoColor=white" alt="Contact and Licensing" /></a>
+  <a href="https://www.filmgearmedia.com/"><img alt="Website" src="https://img.shields.io/badge/Website-filmgearmedia.com-111111?style=for-the-badge&logo=safari&logoColor=white" /></a>
+  <a href="https://x.com/Simon_zhang3"><img alt="X" src="https://img.shields.io/badge/X-@Simon__zhang3-000000?style=for-the-badge&logo=x&logoColor=white" /></a>
+  <a href="https://github.com/simonzhang-film/footage-rescue/releases/tag/v0.4.0"><img alt="Download Footage Rescue" src="https://img.shields.io/badge/Download-Footage%20Rescue-0A84FF?style=for-the-badge&logo=apple&logoColor=white" /></a>
+  <a href="https://ifdian.net/a/simonzhangfilm"><img alt="Sponsor on Afdian" src="https://img.shields.io/badge/Sponsor-%E7%88%B1%E5%8F%91%E7%94%B5-946CE6?style=for-the-badge&logo=githubsponsors&logoColor=white" /></a>
 </p>
 
----
+<p align="center">
+  <sub>Commercial licensing, bug reports with sample files, collaboration → reach out via Website, X (@Simon_zhang3), or GitHub Issues. · 商用授权、带样本文件的问题反馈、合作洽谈 → 欢迎通过官网、X 私信或 GitHub Issues 联系。</sub>
+</p>
 
-### 🎯 Built for Filmmakers — Product Matrix
+<br />
+
+## 🎬 Featured Projects
 
 <table>
   <tr>
-    <td width="33.3%" valign="top">
+    <td width="50%" valign="top">
       <h3>🎞️ <a href="https://github.com/simonzhang-film/footage-rescue">Footage Rescue</a></h3>
-      <p><b>Camera power-loss footage recovery (macOS & CLI)</b></p>
+      <p><b>Clean-room lossless recovery for power-loss camera footage</b><br /><sub>相机断电素材无损急救</sub></p>
       <ul>
-        <li><b>Problem:</b> Unplayable Sony <code>.RSV</code>, Panasonic <code>.MDT</code>, or truncated <code>.MP4</code> clips after battery pull or overheating.</li>
-        <li><b>Verified:</b> 4/4 real Sony A7S III battery-pull clips recovered (99.87%–100%) with <b>10-bit 4:2:2</b> & 1:1 <code>rtmd</code> gyro intact, zero re-encoding.</li>
-        <li><b>Safe Try-First:</b> 100% read-only on source media; preview the first 6s with watermark before full lossless export.</li>
+        <li>Rescues Sony <code>.RSV</code>, Panasonic <code>.MDT</code>, and truncated <code>.MP4</code> clips without re-encoding</li>
+        <li>Full <b>10-bit 4:2:2</b> H.264/HEVC Open-GOP POC rebuild + 1:1 Sony <code>rtmd</code> gyro preservation (verified on real Sony A7S III battery-pull clips)</li>
+        <li>Native bilingual (中 / EN) SwiftUI macOS app: <b>6-second watermarked preview</b> for quick verification + full lossless export without watermark</li>
       </ul>
-      <p>
-        <a href="https://github.com/simonzhang-film/footage-rescue/releases/tag/v0.4.0"><b>⬇️ Download DMG (v0.4.0)</b></a> ·
-        <a href="https://github.com/simonzhang-film/footage-rescue#readme">Docs</a>
-      </p>
+      <p><code>SwiftUI</code> · <code>Python</code> · <code>ISOBMFF</code> · <code>HEVC 10-bit</code></p>
+      <p><b>v0.4.0</b> · <a href="https://github.com/simonzhang-film/footage-rescue/releases/tag/v0.4.0">⬇️ Download (macOS DMG)</a> · <a href="https://github.com/simonzhang-film/footage-rescue">Repo</a></p>
     </td>
-    <td width="33.3%" valign="top">
+    <td width="50%" valign="top">
       <h3>✂️ <a href="https://github.com/simonzhang-film/CutPilot">CutPilot</a> <sub>for macOS</sub></h3>
-      <p><b>Local AI rough-cut & subtitle workbench</b></p>
+      <p><b>Local AI-powered video editing assistant for macOS</b><br /><sub>本地运行的 AI 视频剪辑助手</sub></p>
       <ul>
-        <li><b>Problem:</b> Slow interview transcription & rough-cut assembly when unreleased client footage cannot be uploaded to cloud AI.</li>
-        <li><b>Workflow:</b> On-device Apple Silicon speech transcription, word-level timecode alignment, smart segmentation, and FCPXML / SRT / MP4 export.</li>
-        <li><b>Privacy:</b> 100% offline local inference — raw footage never leaves your Mac.</li>
+        <li>Intelligent local speech transcription &amp; precise subtitle timecode alignment</li>
+        <li>Smart segmentation, automated rough-cut workflow, and FCPXML / SRT / MP4 export for Apple Silicon</li>
+        <li>100% offline processing — raw footage never leaves your Mac</li>
       </ul>
-      <p>
-        <a href="https://github.com/simonzhang-film/CutPilot/releases"><b>⬇️ Preview Builds</b></a> ·
-        <a href="https://github.com/simonzhang-film/CutPilot#readme">Docs</a>
-      </p>
+      <p><code>macOS</code> · <code>Python</code> · <code>Local AI</code> · <code>Post-Production</code></p>
+      <p><b>Beta preview</b> · Apple Silicon · macOS 15+ · <a href="https://github.com/simonzhang-film/CutPilot/releases">⬇️ Download beta</a> · <a href="https://github.com/simonzhang-film/CutPilot">Repo</a></p>
     </td>
-    <td width="33.3%" valign="top">
-      <h3>🎬 <a href="https://github.com/simonzhang-film/minimax-h3-comfyui-workflows">MiniMax H3 Workflows</a></h3>
-      <p><b>Native ComfyUI Ref2VA multi-reference pipelines</b></p>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <h3>🎥 <a href="https://github.com/simonzhang-film/minimax-h3-comfyui-workflows">MiniMax H3 ComfyUI Workflows</a></h3>
+      <p><b>100% native ComfyUI 6-slot multi-reference (Ref2VA) workflows for synchronized video &amp; stereo audio</b><br /><sub>纯原生 ComfyUI 节点 · 6 槽位多图参考 · 视频与立体声同步生成</sub></p>
       <ul>
-        <li><b>Problem:</b> Complex multi-reference video+audio generation setups and high VRAM barriers.</li>
-        <li><b>Ready to Run:</b> 100% native 6-slot ComfyUI workflows — includes <b>RTX 3060 12GB 8-step Turbo</b> and <b>A100 / Colab G4 10s Flagship</b>.</li>
-        <li><b>Open Source:</b> Free for personal & commercial AI video pipelines under MIT.</li>
+        <li>Zero custom nodes required — dual presets for <b>RTX 3060 12GB</b> (<code>720p</code>, 4.0s, 8-step Turbo) and <b>A100 80GB / Colab G4 96GB</b> (<code>1344×768</code>, 10.1s, 24/8-step dual-mode)</li>
+        <li>6-slot <code>&lt;Picture 1&gt;</code>–<code>&lt;Picture 6&gt;</code> multi-reference pipeline with a clean zero-overlap layout and bilingual docs (EN / 中文)</li>
+        <li>Cross-platform Hugging Face model downloaders (Bash / Windows PowerShell 5.1+) and a one-click Google Colab launcher notebook</li>
       </ul>
-      <p>
-        <a href="https://github.com/simonzhang-film/minimax-h3-comfyui-workflows#readme"><b>📖 Workflows & Colab</b></a>
-      </p>
+      <p><code>ComfyUI</code> · <code>MiniMax H3</code> · <code>Ref2VA</code> · <code>RTX 3060 12GB</code> · <code>Colab G4 / A100</code></p>
+      <p><b>MIT</b> (model weights follow upstream licenses) · <a href="https://colab.research.google.com/github/simonzhang-film/minimax-h3-comfyui-workflows/blob/main/notebooks/MiniMax_H3_ComfyUI_Colab_Flagship.ipynb">🚀 Open in Colab</a> · <a href="https://github.com/simonzhang-film/minimax-h3-comfyui-workflows">Repo</a></p>
     </td>
   </tr>
 </table>
 
----
+<!--
+  TODO: Uncomment this section once before/after screenshot & 15s GIF are added under assets/.
 
-### 🛡️ Safety & Engineering Promises
+<br />
 
-- **Strict Read-Only on Source Media**：All recovery & editing tools open original camera files strictly read-only and always write to a new output path — your original card and clips are never altered.
-- **100% Local & Offline-First**：No uploading multi-gigabyte commercial footage to third-party servers.
-- **Clean-Room & Real-Camera Tested**：Core container/bitstream parsers are written from public ISO/ITU specs and verified against real camera failure samples with frame-by-frame decode checks.
-
----
-
-### 📜 Licensing & Commercial Use
-
-> We explicitly distinguish **Source-Available** (noncommercial free, source code public for inspection) from **OSI Open Source** so terms stay transparent for studios and developers:
-
-| Project | Model | License | Personal / Noncommercial | Commercial / Studio Use |
-| :--- | :--- | :--- | :---: | :--- |
-| **[Footage Rescue](https://github.com/simonzhang-film/footage-rescue)** | Source-Available | [PolyForm Noncommercial 1.0.0](https://github.com/simonzhang-film/footage-rescue/blob/main/LICENSE) | ✅ Free | Contact via [FilmGear Media](https://www.filmgearmedia.com/) or [Issues](https://github.com/simonzhang-film/footage-rescue/issues) |
-| **[CutPilot](https://github.com/simonzhang-film/CutPilot)** | Source-Available | [PolyForm Noncommercial 1.0.0](https://github.com/simonzhang-film/CutPilot/blob/main/LICENSE) | ✅ Free | Contact via [FilmGear Media](https://www.filmgearmedia.com/) or [Issues](https://github.com/simonzhang-film/CutPilot/issues) |
-| **[MiniMax H3 ComfyUI Workflows](https://github.com/simonzhang-film/minimax-h3-comfyui-workflows)** | Open Source | [MIT License](https://github.com/simonzhang-film/minimax-h3-comfyui-workflows/blob/main/LICENSE) | ✅ Free | ✅ Free (MIT) |
-
----
+## 👀 See It in Action
 
 <p align="center">
-  🌐 <a href="https://www.filmgearmedia.com/">filmgearmedia.com</a> &nbsp;·&nbsp;
-  ❤️ <a href="https://ifdian.net/a/simonzhangfilm">Support on 爱发电 (Afdian)</a> &nbsp;·&nbsp;
-  💬 <a href="https://github.com/simonzhang-film/footage-rescue/issues">Bug Reports & Licensing Inquiries</a>
+  <img src="assets/footage-rescue-before-after.png" alt="Footage Rescue: before and after recovery" width="85%" />
+  <br />
+  <sub><b>Before:</b> Unplayable Sony A7S III .RSV clip → <b>After:</b> Losslessly recovered and playing in NLE with 10-bit 4:2:2 &amp; rtmd intact</sub>
 </p>
+
+<p align="center">
+  <img src="assets/footage-rescue-demo.gif" alt="Footage Rescue 15-second workflow demo" width="85%" />
+  <br />
+  <sub>15-second workflow: drop in → 6s preview → full lossless export</sub>
+</p>
+-->
+
+<br />
+
+## 🔐 What You Can Expect
+
+- **Local-first, offline.** Footage Rescue and CutPilot run on your Mac. Your raw footage is not uploaded anywhere. · 素材在你的 Mac 上本地处理，绝不上传。
+- **Non-destructive by design.** Your original files and cards stay strictly read-only; recovered clips are written out as new files. · 原始素材与存储卡全程只读不改写，恢复结果另存为新文件。
+- **No re-encoding in recovery.** Footage Rescue rebuilds the container index rather than transcoding, preserving 10-bit 4:2:2 color and Sony `rtmd` gyro metadata. · 零重编码，完整保留 10-bit 4:2:2 画质与索尼 `rtmd` 陀螺仪元数据。
+- **Honest licensing.** Source-available is not the same as OSI open source. The table below states each repository's terms clearly. · 源码可见 ≠ 开源，各仓库授权范围见下表。
+
+<br />
+
+## 📜 Licensing at a Glance · 协议一览
+
+| Project | License | Type | Personal / non-commercial | Commercial use |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Footage Rescue](https://github.com/simonzhang-film/footage-rescue)** | [PolyForm Noncommercial 1.0.0](https://github.com/simonzhang-film/footage-rescue/blob/main/LICENSE) | 🟠 **Source-available** (not open source) | Free to use and try | Separate license required → [Website](https://www.filmgearmedia.com/) / [X](https://x.com/Simon_zhang3) / [Issues](https://github.com/simonzhang-film/footage-rescue/issues) |
+| **[CutPilot](https://github.com/simonzhang-film/CutPilot)** | [PolyForm Noncommercial 1.0.0](https://github.com/simonzhang-film/CutPilot/blob/main/LICENSE) | 🟠 **Source-available** (not open source) | Free to use and try (beta preview) | Separate license required → [Website](https://www.filmgearmedia.com/) / [X](https://x.com/Simon_zhang3) / [Issues](https://github.com/simonzhang-film/CutPilot/issues) |
+| **[MiniMax H3 ComfyUI Workflows](https://github.com/simonzhang-film/minimax-h3-comfyui-workflows)** | [MIT](https://github.com/simonzhang-film/minimax-h3-comfyui-workflows/blob/main/LICENSE) | 🟢 **Open source** | Free | Free (model weights follow upstream licenses) |
+
+<sub>Not sure whether your use counts as commercial? Ask before you ship. · 不确定是否属于商用？使用或分发前欢迎先联系确认。</sub>
+
+<br />
+
+## 🛠️ Focus Areas
+
+- **Camera & Media Containers**: ISOBMFF (`MP4`/`MOV`), Sony XAVC S / HS / S-I, H.264 / H.265 bitstream parsing, `rtmd` gyro telemetry
+- **Native macOS Apps**: SwiftUI, Apple Silicon media pipelines, local-first desktop workflows
+- **AI for Filmmaking**: Offline speech alignment, automated rough cuts, multi-reference AI cinema workflows (ComfyUI / MiniMax H3)
+
+<br />
+
+## 📬 Get in Touch
+
+- 🌐 Website: [filmgearmedia.com](https://www.filmgearmedia.com/)
+- 𝕏 X: [@Simon_zhang3](https://x.com/Simon_zhang3)
+- ❤️ Support: [爱发电 (Afdian)](https://ifdian.net/a/simonzhangfilm)
+- 🐛 Bug reports: Open an issue in [Footage Rescue](https://github.com/simonzhang-film/footage-rescue/issues) or [CutPilot](https://github.com/simonzhang-film/CutPilot/issues) with your camera model, file extension, and (if shareable) a short sample clip. · 反馈问题时请附上相机型号、文件后缀，如方便也请提供样本片段。
