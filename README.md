@@ -54,12 +54,12 @@
       <h3>🎥 <a href="https://github.com/simonzhang-film/minimax-h3-comfyui-workflows">MiniMax H3 ComfyUI Workflows</a></h3>
       <p><b>100% native ComfyUI 6-slot multi-reference (Ref2VA) workflows for synchronized video &amp; stereo audio</b><br /><sub>纯原生 ComfyUI 节点 · 6 槽位多图参考 · 视频与立体声同步生成</sub></p>
       <ul>
-        <li>Zero custom nodes required — dual presets for <b>RTX 3060 12GB</b> (<code>720p</code>, 4.0s, 8-step Turbo) and <b>A100 80GB / Colab G4 96GB</b> (<code>1344×768</code>, 10.1s, 24/8-step dual-mode)</li>
-        <li>6-slot <code>&lt;Picture 1&gt;</code>–<code>&lt;Picture 6&gt;</code> multi-reference pipeline with a clean zero-overlap layout and bilingual docs (EN / 中文)</li>
-        <li>Cross-platform Hugging Face model downloaders (Bash / Windows PowerShell 5.1+) and a one-click Google Colab launcher notebook</li>
+        <li>Zero custom nodes required — dual presets for <b>RTX 3060 12GB</b> (<code>720p</code>, verified 107f / 4.46s @ 24fps, 8-step Turbo) and <b>A100 80GB / Colab G4 96GB</b> (<code>1344×768</code>, 10.1s, 24/8-step dual-mode)</li>
+        <li>6-slot <code>&lt;Picture 1&gt;</code>–<code>&lt;Picture 6&gt;</code> multi-reference pipeline with a clean zero-overlap layout, verified RTX 3060 benchmark, and bilingual docs (EN / 中文)</li>
+        <li>Includes cross-platform Hugging Face downloaders (Bash / Windows PowerShell 5.1+), one-click Colab notebook, and a bundled <b>Agent Skill</b> (<code>npx skills add simonzhang-film/minimax-h3-comfyui-workflows</code>)</li>
       </ul>
-      <p><code>ComfyUI</code> · <code>MiniMax H3</code> · <code>Ref2VA</code> · <code>RTX 3060 12GB</code> · <code>Colab G4 / A100</code></p>
-      <p><b>MIT</b> (model weights follow upstream licenses) · <a href="https://colab.research.google.com/github/simonzhang-film/minimax-h3-comfyui-workflows/blob/main/notebooks/MiniMax_H3_ComfyUI_Colab_Flagship.ipynb">🚀 Open in Colab</a> · <a href="https://github.com/simonzhang-film/minimax-h3-comfyui-workflows">Repo</a></p>
+      <p><code>ComfyUI</code> · <code>MiniMax H3</code> · <code>Ref2VA</code> · <code>RTX 3060 12GB</code> · <code>Colab G4 / A100</code> · <code>Agent Skill</code></p>
+      <p><b>MIT</b> (model weights follow upstream licenses) · <a href="https://colab.research.google.com/github/simonzhang-film/minimax-h3-comfyui-workflows/blob/main/notebooks/MiniMax_H3_ComfyUI_Colab_Flagship.ipynb">🚀 Open in Colab</a> · <a href="https://github.com/simonzhang-film/minimax-h3-comfyui-workflows/blob/main/skills/minimax-h3-comfyui/SKILL.md">🤖 Agent Skill</a> · <a href="https://github.com/simonzhang-film/minimax-h3-comfyui-workflows/blob/main/benchmarks/rtx3060-1ref/README.md">📊 3060 Benchmark</a> · <a href="https://github.com/simonzhang-film/minimax-h3-comfyui-workflows">Repo</a></p>
     </td>
   </tr>
 </table>
