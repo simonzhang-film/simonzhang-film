@@ -12,6 +12,7 @@
   <a href="https://www.filmgearmedia.com/"><img alt="Website" src="https://img.shields.io/badge/Website-filmgearmedia.com-111111?style=for-the-badge&logo=safari&logoColor=white" /></a>
   <a href="https://x.com/Simon_zhang3"><img alt="X" src="https://img.shields.io/badge/X-@Simon__zhang3-000000?style=for-the-badge&logo=x&logoColor=white" /></a>
   <a href="https://github.com/simonzhang-film/footage-rescue/releases/tag/v0.4.0"><img alt="Download Footage Rescue" src="https://img.shields.io/badge/Download-Footage%20Rescue-0A84FF?style=for-the-badge&logo=apple&logoColor=white" /></a>
+  <a href="https://ko-fi.com/simonzhangfilm"><img alt="Support on Ko-fi" src="https://img.shields.io/badge/Ko--fi-Support-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white" /></a>
   <a href="https://ifdian.net/a/simonzhangfilm"><img alt="Sponsor on Afdian" src="https://img.shields.io/badge/Sponsor-%E7%88%B1%E5%8F%91%E7%94%B5-946CE6?style=for-the-badge&logo=githubsponsors&logoColor=white" /></a>
 </p>
 
@@ -118,5 +119,6 @@
 
 - 🌐 Website: [filmgearmedia.com](https://www.filmgearmedia.com/)
 - 𝕏 X: [@Simon_zhang3](https://x.com/Simon_zhang3)
-- ❤️ Support: [爱发电 (Afdian)](https://ifdian.net/a/simonzhangfilm)
+- ☕ Support (Global): [Ko-fi (ko-fi.com/simonzhangfilm)](https://ko-fi.com/simonzhangfilm)
+- ❤️ Support (CN): [爱发电 (ifdian.net/a/simonzhangfilm)](https://ifdian.net/a/simonzhangfilm)
 - 🐛 Bug reports: Open an issue in [Footage Rescue](https://github.com/simonzhang-film/footage-rescue/issues) or [CutPilot](https://github.com/simonzhang-film/CutPilot/issues) with your camera model, file extension, and (if shareable) a short sample clip. · 反馈问题时请附上相机型号、文件后缀，如方便也请提供样本片段。
