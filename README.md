@@ -50,7 +50,7 @@
     </td>
   </tr>
   <tr>
-    <td colspan="2" valign="top">
+    <td width="50%" valign="top">
       <h3>🎥 <a href="https://github.com/simonzhang-film/minimax-h3-comfyui-workflows">MiniMax H3 ComfyUI Workflows</a></h3>
       <p><b>100% native ComfyUI 6-slot multi-reference (Ref2VA) workflows for synchronized video &amp; stereo audio</b><br /><sub>纯原生 ComfyUI 节点 · 6 槽位多图参考 · 视频与立体声同步生成</sub></p>
       <ul>
@@ -60,6 +60,17 @@
       </ul>
       <p><code>ComfyUI</code> · <code>MiniMax H3</code> · <code>Ref2VA</code> · <code>RTX 3060 12GB</code> · <code>Colab G4 / A100</code> · <code>Agent Skill</code></p>
       <p><b>MIT</b> (model weights follow upstream licenses) · <a href="https://colab.research.google.com/github/simonzhang-film/minimax-h3-comfyui-workflows/blob/main/notebooks/MiniMax_H3_ComfyUI_Colab_Flagship.ipynb">🚀 Open in Colab</a> · <a href="https://github.com/simonzhang-film/minimax-h3-comfyui-workflows/blob/main/skills/minimax-h3-comfyui/SKILL.md">🤖 Agent Skill</a> · <a href="https://github.com/simonzhang-film/minimax-h3-comfyui-workflows/blob/main/benchmarks/rtx3060-1ref/README.md">📊 3060 Benchmark</a> · <a href="https://github.com/simonzhang-film/minimax-h3-comfyui-workflows">Repo</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>⚙️ <a href="https://github.com/simonzhang-film/antigravity-global-rules">Antigravity Global Rules</a></h3>
+      <p><b>Lightweight dual-edition global rules (<code>GEMINI.md</code>) for Google Antigravity</b><br /><sub>Antigravity 轻量全局工作偏好规则双版本</sub></p>
+      <ul>
+        <li>Lean ~<b>600–700 tokens</b> always-on budget with zero forced browser sweeps or heavy HTML overhead — fast daily workflows without prompt bloat</li>
+        <li>Dual editions: <b>With Codex CLI</b> (confirmation-gated <code>codex review</code> for medium/high-complexity changes) and <b>Standard</b> (zero external dependencies)</li>
+        <li>Built-in guardrails for direct non-sycophantic feedback, interactive secret/config scripts, read-only raw media protection, cross-platform UTF-8 LF, and bilingual sync prompts</li>
+      </ul>
+      <p><code>Antigravity</code> · <code>GEMINI.md</code> · <code>Codex CLI</code> · <code>AI Workflow</code></p>
+      <p><b>MIT</b> · <a href="https://github.com/simonzhang-film/antigravity-global-rules/blob/main/rules/GEMINI.with-codex.md">⬇️ With Codex</a> · <a href="https://github.com/simonzhang-film/antigravity-global-rules/blob/main/rules/GEMINI.standard.md">⬇️ Standard</a> · <a href="https://github.com/simonzhang-film/antigravity-global-rules">Repo</a></p>
     </td>
   </tr>
 </table>
@@ -102,6 +113,7 @@
 | **[Footage Rescue](https://github.com/simonzhang-film/footage-rescue)** | [PolyForm Noncommercial 1.0.0](https://github.com/simonzhang-film/footage-rescue/blob/main/LICENSE) | 🟠 **Source-available** (not open source) | Free to use and try | Separate license required → [Website](https://www.filmgearmedia.com/) / [X](https://x.com/Simon_zhang3) / [Issues](https://github.com/simonzhang-film/footage-rescue/issues) |
 | **[CutPilot](https://github.com/simonzhang-film/CutPilot)** | [PolyForm Noncommercial 1.0.0](https://github.com/simonzhang-film/CutPilot/blob/main/LICENSE) | 🟠 **Source-available** (not open source) | Free to use and try (beta preview) | Separate license required → [Website](https://www.filmgearmedia.com/) / [X](https://x.com/Simon_zhang3) / [Issues](https://github.com/simonzhang-film/CutPilot/issues) |
 | **[MiniMax H3 ComfyUI Workflows](https://github.com/simonzhang-film/minimax-h3-comfyui-workflows)** | [MIT](https://github.com/simonzhang-film/minimax-h3-comfyui-workflows/blob/main/LICENSE) | 🟢 **Open source** | Free | Free (model weights follow upstream licenses) |
+| **[Antigravity Global Rules](https://github.com/simonzhang-film/antigravity-global-rules)** | [MIT](https://github.com/simonzhang-film/antigravity-global-rules/blob/main/LICENSE) | 🟢 **Open source** | Free | Free |
 
 <sub>Not sure whether your use counts as commercial? Ask before you ship. · 不确定是否属于商用？使用或分发前欢迎先联系确认。</sub>
 
